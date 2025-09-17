@@ -1,0 +1,48 @@
+* {
+    font-size: 28px;
+    background-color: black;
+    color: #7C3;
+    font-family: "VagTrashsans", "Arial", "Wingdings";
+}
+
+.station_title {
+    font-size: 40px;
+    margin: 0 30px 5px 30px;
+}
+
+.u1 {
+    color: blue;
+}
+
+.u2 {
+    color: red;
+}
+
+.u3 {
+    color: cyan;
+}
+
+.time_punctual {
+
+}
+
+.time_late {
+    color: orange;
+}
+
+.time_very_late {
+    color: red;
+}
+
+.time_punctual .time_late .time_very_late{
+}
+
+
+.direction {
+    margin-left: 20px;
+}
+
+.line {
+    margin-right: 10px;
+    margin-left: 5px;
+}
