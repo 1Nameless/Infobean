@@ -1,3 +1,4 @@
+#! /bin/env python3
 import math, configparser, yaml, sys
 import gi, requests, datetime, sched, time
 from dateutil import parser
@@ -83,8 +84,10 @@ def generate_train_table():
             time_to_departure = 0
 
         if(time_to_departure == 0):
-            if(departure.transport_mode == "BUS"): time_to_departure = BUS_SYMBOL
-            else: time_to_departure = TRAIN_SYMBOL
+            if(departure.transport_mode == "Bus"):
+                time_to_departure = BUS_SYMBOL
+            else:
+                time_to_departure = TRAIN_SYMBOL
             
         l = Gtk.Label(label=departure.line)
         d = Gtk.Label(label=departure.direction)
